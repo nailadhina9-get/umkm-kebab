@@ -1,0 +1,71 @@
+/* Warna dasar tema kebab */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #F6E7D8; /* krem lembut */
+    color: #3B2E2A; /* teks coklat gelap */
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigasi */
+nav {
+    background-color: #6B3E26; /* coklat tua */
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-menu li a {
+    color: #FFF9F3;
+}
+
+.nav-menu li a:hover,
+.nav-menu li a.active {
+    color: #E97B23; /* oranye keemasan */
+    border-bottom: 2px solid #E97B23;
+}
+
+/* Header / Hero section */
+header.hero {
+    background: linear-gradient(to bottom right, #B02E0C, #E97B23);
+    color: #FFF9F3;
+    text-align: center;
+    padding: 60px 0;
+}
+
+/* Keunggulan & Testimoni */
+.keunggulan, .testimoni {
+    background-color: #FFF9F3;
+    padding: 40px 0;
+}
+
+.fitur-list li {
+    background: #F6E7D8;
+    border-left: 5px solid #E97B23;
+    color: #3B2E2A;
+}
+
+/* Kartu testimoni */
+.testimoni .card {
+    background-color: #FFFFFF;
+    border-left: 5px solid #B02E0C;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Tombol kirim form */
+form button[type="submit"] {
+    background-color: #E97B23;
+}
+
+form button[type="submit"]:hover {
+    background-color: #B02E0C;
+}
+
+/* Footer */
+footer {
+    background-color: #6B3E26;
+    color: #FFF9F3;
+    text-align: center;
+    padding: 20px;
+    font-weight: bold;
+}
